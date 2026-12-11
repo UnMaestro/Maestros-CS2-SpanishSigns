@@ -1,4 +1,4 @@
-# Spanish Signs WE-Module for Cities: Skylines II  
+# Spanish Signs WE-Module
 
 Hola and Hello!  
 This is a **Write Everywhere module** that brings a collection of **Spanish road and traffic signs** into your game.  
